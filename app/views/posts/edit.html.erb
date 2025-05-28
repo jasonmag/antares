@@ -1,0 +1,13 @@
+<% content_for :title, "Editing post" %>
+
+<div class="max-w-2xl mx-auto p-6 bg-white rounded-lg shadow space-y-6">
+  <h1 class="text-3xl font-bold text-gray-900">Edit Post</h1>
+
+  <%= render "form", post: @post %>
+
+  <div class="flex items-center space-x-4 pt-4">
+    <%= link_to "Show this post", @post, class: "text-blue-600 hover:underline" %>
+    <span class="text-gray-400">|</span>
+    <%= link_to "Back to posts", posts_path, class: "text-blue-600 hover:underline" %>
+  </div>
+</div>
